@@ -69,7 +69,7 @@ return packer.startup(function(use)
 
   -- sidebar
   use { "nvim-tree/nvim-web-devicons", commit = "c72328a5494b4502947a022fe69c0c47e53b6aa6" }
-  use "sidebar-nvim/sidebar.nvim"
+  use "synchronal/sidebar.nvim"
 
   -- color schemes
   use "chriskempson/base16-vim"
