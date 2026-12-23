@@ -9,7 +9,7 @@ npairs.setup {
     lua = { "string", "source" },
     javascript = { "string", "template_string" },
   },
-  disable_filetype = { "TelescopePrompt", "SidebarNvim", "vim" },
+  disable_filetype = { "TelescopePrompt", "Sidebar", "vim" },
   fast_wrap = {
     map = "<M-e>",
     chars = { "{", "[", "(", '"', "'" },

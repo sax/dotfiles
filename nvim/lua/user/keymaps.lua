@@ -60,6 +60,6 @@ keymap("n", "<C-j>", "<cmd>Telescope live_grep<CR>", opts)
 keymap("n", "<C-p>", "<cmd>Telescope find_files<CR>", opts)
 
 -- Sidebar
-keymap("n", "<leader><tab>", ":SidebarNvimToggle<CR>", opts)
+keymap("n", "<leader><tab>", ":SidebarToggle<CR>", opts)
 
 
